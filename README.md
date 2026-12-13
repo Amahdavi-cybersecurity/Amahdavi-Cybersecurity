@@ -1,14 +1,42 @@
 <h1 align="center">🌐 Welcome to Ari's Cybersecurity Portfolio! 👨‍💻<h1>
 
 
-## 👨‍🎓 Who Am I? 
+#👨‍💻 Who Am I?
 
-**Hi, I'm Ari!**
-**A cybersecurity professional with experience supporting national security initiatives at the Department of Homeland Security. I’ve interned with TSA’s Cybersecurity Compliance & Risk Division, where I contributed to cybersecurity policy, risk management, and infrastructure protection efforts.** 
+Hi, I’m Ari!
 
-**I hold certifications including CompTIA CASP+, PenTest+, Security+, AWS Cloud Practitioner, and ISC2 Certified in Cybersecurity. My technical skills include network security, vulnerability assessment, and compliance with frameworks like NIST and ISO 27001.**
+I’m a cybersecurity professional and ethical hacker with experience supporting national security initiatives at the Department of Homeland Security (DHS) and Transportation Security Administration (TSA), contributing to cybersecurity policy, risk management, compliance, and critical infrastructure protection.
 
-**I’m currently pursuing two master’s degrees in cybersecurity from UMGC and Georgetown University and am passionate about using technology to strengthen cyber resilience in both public and private sectors.**
+🎓 Education
+
+* Master’s Degree in Cybersecurity
+* Bachelor’s Degree in Cybersecurity
+* Associate Degree in Cybersecurity
+* Academic Excellence — 4.0 GPA
+
+🏆 Professional Certifications
+
+* CompTIA CASP+
+* CompTIA PenTest+
+* CompTIA Security+
+* AWS Certified Cloud Practitioner
+* ISC2 Certified in Cybersecurity (CC)
+
+🛡️ Areas of Expertise
+
+* Ethical Hacking & Penetration Testing
+* Network Security & Vulnerability Assessment
+* Cloud Security
+* Cybersecurity Risk Management
+* NIST & ISO 27001 Frameworks
+
+🚀 My Mission
+
+I’m passionate about making cybersecurity accessible to everyone. Through hands-on labs, practical tutorials, and real-world scenarios, my goal is to teach ethical hacking from beginner to advanced levels and empower the next generation of cybersecurity professionals.
+
+Hack. Learn. Defend.
+
+Think like an attacker. Protect like a defender.
 
 
 ---
